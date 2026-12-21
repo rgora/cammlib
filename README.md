@@ -1,6 +1,6 @@
-# camm-pyscf
+# cammlib
 
-[![DOI](https://zenodo.org/badge/github/1490077383.svg)](https://doi.org/10.5281/zenodo.25016582)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25016582.svg)](https://doi.org/10.5281/zenodo.25016582)
 
 Cumulative atomic multipole moments (CAMM) and transition CAMM (TrCAMM) for densities computed with
 [PySCF](https://pyscf.org): ground and excited states (TDDFT/TDA), spin-free X2C and two-component
@@ -145,7 +145,7 @@ The tests check that:
 
 If you use this code, please cite the CAMM papers and this software (see [`CITATION.cff`](CITATION.cff)):
 
-* R. W. Góra, B. Błasiak, *camm-pyscf: cumulative atomic multipole moments for PySCF densities*, Zenodo (2026),
+* R. W. Góra, B. Błasiak, *cammlib: cumulative atomic multipole moments for PySCF densities*, Zenodo (2026),
   doi:[10.5281/zenodo.25016582](https://doi.org/10.5281/zenodo.25016582)
 
 * W. A. Sokalski, R. A. Poirier, *Chem. Phys. Lett.* **98**, 86 (1983), doi:10.1016/0009-2614(83)80208-5
