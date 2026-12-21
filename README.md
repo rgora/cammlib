@@ -1,6 +1,6 @@
 # cammlib
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25016582.svg)](https://doi.org/10.5281/zenodo.25016582)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25016582-blue.svg)](https://doi.org/10.5281/zenodo.25016582)
 
 Cumulative atomic multipole moments (CAMM) and transition CAMM (TrCAMM) for densities computed with
 [PySCF](https://pyscf.org): ground and excited states (TDDFT/TDA), spin-free X2C and two-component
