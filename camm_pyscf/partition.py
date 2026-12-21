@@ -117,6 +117,9 @@ def lmtp(mf, method='boys', kmax=KMAX, orbitals=None, name=''):
     Returns a DMTP with the nuclear charges at the atoms (first natm sites) and the moments of the localized
     orbital densities about their centroids; info['centroids_of'] gives the orbital behind each site.
     """
+    # TODO: for very large systems (~1e4 atoms) use method B here: one set of moment integrals about a common
+    #       origin, additive orbital moments, then translation to the centroids (DMTP.recentered).  At present
+    #       full integral matrices are computed for every centroid, i.e. the cost grows as n_occ * n_AO^2.
     mol = mf.mol
     sets = localized_orbitals(mf, method) if orbitals is None else orbitals
     idx = all_indices(kmax)
