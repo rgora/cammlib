@@ -25,7 +25,7 @@ classifiers = [
 test = ["pytest"]
 
 [project.urls]
-Repository = "https://github.com/rgora/camm-pyscf"
+Repository = "https://github.com/rgora/cammlib"
 
 [tool.setuptools]
 packages = ["camm_pyscf"]

@@ -16,7 +16,7 @@ electrostatic interaction energy.
 - [Theory](docs/Theory.md): CAMM (moments about the nuclei and the equivalent additive-moment recursion),
   multipole interaction energies and couplings, CABMM, LMTP, ESP/TrESP charges, rigid transformations,
   traceless moments and relativistic densities.
-- [Molecular multipoles and CAMM](https://rgora.github.io/camm/) — an interactive tutorial comparing
+- [Molecular multipoles and CAMM](https://rgora.github.io/camm_nb/) — an interactive tutorial and [editable notebook](https://github.com/rgora/camm_nb/blob/main/Molecular_multipoles_and_CAMM.ipynb) comparing
   the one-centre expansion, CAMM and Stone DMA with the electrostatic potential of water computed in PySCF.
 - [References](docs/References.md): citation of the software and of the method papers.
 
@@ -72,7 +72,7 @@ columns of a moment array follow `all_indices(kmax)`. The moments are non-tracel
 ## Installation
 
 ```bash
-pip install git+https://github.com/rgora/camm-pyscf
+pip install git+https://github.com/rgora/cammlib
 # or, from a clone:
 pip install -e .
 ```
